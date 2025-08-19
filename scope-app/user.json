@@ -1,0 +1,21 @@
+{
+  "fullname": "Reksmey",
+  "age": 25,
+  "major": "IT",
+  "position": "Manager",
+  "specialized": [
+    "Web Design",
+    "iOS App Development",
+    "Spring Framework",
+    "DevOps",
+    "Managment & Leadership",
+    "Project Mentor"
+  ],
+  "course": {
+    "id" : 1,
+    "title": "Web Design",
+    "description": "Learn the fundamentals of web design, including HTML, CSS, and JavaScript."
+  },
+  "remark": "R & D Department",
+  "status": true
+}
